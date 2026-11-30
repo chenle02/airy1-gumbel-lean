@@ -1,0 +1,38 @@
+{
+  "schema": "lower-receipt/1",
+  "commit": "b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878",
+  "lean_toolchain": "leanprover/lean4:v4.35.0",
+  "mathlib_rev": "cfc55fc58714a59dc06e6e79edc6d1d95140d3c2",
+  "sorry_count": 0,
+  "axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "report_sha256": "7c9fc78d48f0a27c30aadaaa66db12cce4f4b18c5dc8a2023b0c73ffe27a4a56",
+  "job_id": "systemd-user:airy1-v0110-main-verify.service:b339a3f423e14e54976990d7e2488c4d@h-f985343177f7",
+  "checker": "verify.sh (lake build Airy1Gumbel Airy1GumbelContrib; scripts/audit.py exact theorem inventory over AxiomCheck.lean #print axioms; negative controls)",
+  "generated_at": "2026-11-30T15:45:03Z",
+  "job_stdout_sha256": "7c26455532bd415a4129f5b3287c51faf9a509eff751ec5c8e0ac35e5be4e82c",
+  "manifest_sha256": "b1e42509f71fada2a7538291a8d5c5763062d67807c67751465e98c600763698",
+  "log_commit_bound": true,
+  "claim_axioms": {
+    "checked": 163,
+    "nonstandard": [],
+    "missing": []
+  },
+  "producer": {
+    "lean_pkg": "0.30.0",
+    "install": "installed",
+    "commit": null,
+    "dirty": null,
+    "sources_sha256": "ea960a07ad89b9591dadf68f928d120587eb1cf92fc90e0abd4a4530ae507ce2",
+    "source_files": 101,
+    "python": "3.12.3",
+    "bytecode_tag": "cpython-312",
+    "bytecode_files": 85,
+    "bytecode_sha256": "cbd4df8f900676d0d04b7c3f022c01ca7d5f19f5febba8dc5fe6ae13999491aa",
+    "other_bytecode_files": 0
+  },
+  "unit_properties_sha256": "515c627b9e9b3950ff10a16c0ed50247745d637b3b6dc6cca2934134203977da"
+}
