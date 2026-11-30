@@ -15,8 +15,10 @@ Mathlib only and contain no proof); `Solution.lean` proves each statement from t
 The first two theorems state the conclusion of Theorem 1.1 of Le Chen and Fei Pu, *Gumbel
 Fluctuations of the Maximum of the Airy₁ Process* (arXiv 2611.23658v1), in its normalized
 real-length form, under the three named inputs `Airy1FddPositive`, `GOELeftTail` and
-`CubicStrongMixing`. The inputs are assumptions, so the comparator check verifies the headline
-under these inputs; it does not verify the inputs themselves.
+`CubicStrongMixing`. In these two statements the inputs are hypotheses, so their comparator
+check verifies the headline under these inputs. Since v0.10.0 the comparator also checks the
+first two inputs themselves, `goeLeftTail_holds` and `airy1FddPositive_holds` below;
+`CubicStrongMixing` and the package's other named inputs remain assumed, not proved.
 
 Since v0.9.0 two more statements are compared. `airy1FddPositive_of_goeLeftTail` states that the
 first input follows from the second: under `GOELeftTail` alone, the Airy₁ finite-dimensional
@@ -31,8 +33,8 @@ Since v0.10.0 three more statements are compared. `goeLeftTail_holds` states the
 without the hypotheses `Airy1FddPositive` and `GOELeftTail`, so its conclusion holds under
 `CubicStrongMixing` only. None of them proves `CubicStrongMixing`.
 
-Both theorems assert, from `Airy1FddPositive` and `GOELeftTail` alone, that an Airy₁ process
-law exists. They differ in where the mixing input enters.
+The first two theorems both assert, from `Airy1FddPositive` and `GOELeftTail` alone, that an
+Airy₁ process law exists. They differ in where the mixing input enters.
 
 * In `gumbel_limit_continuum_real_normalized_airy1_final₂`, the first two inputs also give, for
   every Airy₁ law `μ`, a version with continuous paths on `[0, ∞)`. The mixing input is assumed
