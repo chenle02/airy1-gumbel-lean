@@ -4,6 +4,8 @@ Result numbers are those of arXiv:2611.23658v1.
 
 ## 0.11.0
 
+Zenodo: version DOI [10.5281/zenodo.24690322](https://doi.org/10.5281/zenodo.24690322); concept DOI [10.5281/zenodo.24398888](https://doi.org/10.5281/zenodo.24398888).
+
 - Four input-free corollaries in `Airy1Gumbel/QRComposedCorollaries.lean`: the general
   block-maxima theorems `pair_adjacent_isEquivalent`, `touching_of_QR`,
   `separated_pair_bound` and `separated_of_QR` at the constructed block maxima
