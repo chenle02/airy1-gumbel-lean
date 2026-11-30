@@ -14,7 +14,7 @@
   <a class="skip" href="#content">Skip to content</a>
   <header>
     <a class="brand" href="./"><span>Airy₁ Gumbel: Lean Companion</span></a>
-    <a class="version" href="https://github.com/chenle02/airy1-gumbel-lean/releases/tag/v0.10.1" title="Release v0.10.1">v0.10.1</a>
+    <a class="version" href="https://github.com/chenle02/airy1-gumbel-lean/releases/tag/v0.11.0" title="Release v0.11.0">v0.11.0</a>
     <span class="tagline">Lean 4 paper companion · Theorem 1.1 under one named input, CubicStrongMixing · Apache-2.0</span>
   </header>
   <div class="shell">
@@ -229,12 +229,38 @@ larger parameter range), with no named input. All twelve are shown as outside in
 gives the declarations.</p>
 </li>
 <li>
+<p>Corollary 1.3 and Proposition 1.4 are proved for a general process under the
+Quastel–Remenik block-law records <code>QRUnitBlockLaw</code>, <code>QRTwoBlockLaw</code> and
+<code>QRTwoIntervalLaw</code> (<code>pair_adjacent_isEquivalent</code>, <code>touching_of_QR</code>,
+<code>separated_pair_bound</code>, <code>separated_of_QR</code>), which are proved for the constructed
+process. Since v0.11.0 both are also proved for the constructed process with no named
+input: Corollary 1.3 in its joint form
+(<code>pair_adjacent_isEquivalent_airy1_no_fdd_goe_input</code>; the conditional form, the paper's
+"in particular", follows with the one-block tail and is not a separate theorem),
+Proposition 1.4 as a two-constant form of the bound (1.4)
+(<code>separated_pair_bound_airy1_no_fdd_goe_input</code>) and the sum at Gumbel levels
+(<code>separated_airy1_no_fdd_goe_input</code>, <code>N Σ_{j=2}^{m_N} → 0</code>), not as <code>o(ρ(M))</code> over
+<code>j ≤ ⌊χ√(2M)⌋</code>.</p>
+</li>
+<li>
 <p>This repository does not certify the whole manuscript: it checks the main theorem
 along the route described above and the component results listed in
 <a href="https://github.com/chenle02/airy1-gumbel-lean/blob/main/claims.yaml"><code>claims.yaml</code></a> and <a href="https://github.com/chenle02/airy1-gumbel-lean/blob/main/contrib/claims.yaml"><code>contrib/claims.yaml</code></a>.</p>
 </li>
 </ul>
 </div>
+<p>Since v0.11.0, Corollary 1.3 and Proposition 1.4 are proved for the constructed process
+with no named input, in
+<a href="https://github.com/chenle02/airy1-gumbel-lean/blob/main/Airy1Gumbel/QRComposedCorollaries.lean"><code>Airy1Gumbel/QRComposedCorollaries.lean</code></a>: four
+corollaries apply the general block-maxima theorems to <code>airy1BlockMax airy1FddPositive_holds</code>
+under <code>airy1Law airy1FddPositive_holds</code>, with the Quastel–Remenik block laws supplied by
+the input-free v0.10.0 corollaries. <code>pair_adjacent_isEquivalent_airy1_no_fdd_goe_input</code>
+states Corollary 1.3 in its joint form, <code>P(Y₀ &gt; M, Y₁ &gt; M) ~ ρ(M)/(4M)</code> as <code>M → ∞</code>, and
+<code>touching_airy1_no_fdd_goe_input</code> is the touching estimate of Section 5,
+<code>N P(Y₀ &gt; u_N(z), Y₁ &gt; u_N(z)) → 0</code>. <code>separated_pair_bound_airy1_no_fdd_goe_input</code> is the
+bound of Proposition 1.4 in a two-constant form that implies (1.4), and
+<code>separated_airy1_no_fdd_goe_input</code> the sum at Gumbel levels. No existing statement, proof,
+claim or input changed; the four new claims are <code>internal</code> (built, not compared).</p>
 <p>Since v0.10.0, <code>GOELeftTail</code> and <code>Airy1FddPositive</code> are theorems with no hypothesis, and
 the headline holds under one named input, <code>CubicStrongMixing</code>.
 <a href="https://github.com/chenle02/airy1-gumbel-lean/blob/main/Airy1Gumbel/GOELeftTailDischarge.lean"><code>Airy1Gumbel.goeLeftTail_holds</code></a> <code>: GOELeftTail</code>
@@ -497,7 +523,7 @@ narrated by a synthetic voice). Episode 2 explains that mixing bound.</p>
     </main>
   </div>
   <footer>
-    Version 0.10.1 (released 2026-11-30) · <a href="https://doi.org/10.5281/zenodo.24684407">doi:10.5281/zenodo.24684407</a> · airy1-gumbel-lean · Lean code by Le Chen · the paper is by Le Chen and Fei Pu (<a href="https://arxiv.org/abs/2611.23658v1">arXiv:2611.23658v1</a>) · developed with <a href="https://github.com/lean-pkg/lean-pkg">lean-pkg</a> · <a href="https://github.com/chenle02/airy1-gumbel-lean/blob/main/CITATION.cff">CITATION.cff</a> · <a href="https://github.com/chenle02/airy1-gumbel-lean/blob/main/LICENSE">Apache-2.0</a>
+    Version 0.11.0 (released 2026-11-30) · <a href="https://doi.org/10.5281/zenodo.24690322">doi:10.5281/zenodo.24690322</a> · airy1-gumbel-lean · Lean code by Le Chen · the paper is by Le Chen and Fei Pu (<a href="https://arxiv.org/abs/2611.23658v1">arXiv:2611.23658v1</a>) · developed with <a href="https://github.com/lean-pkg/lean-pkg">lean-pkg</a> · <a href="https://github.com/chenle02/airy1-gumbel-lean/blob/main/CITATION.cff">CITATION.cff</a> · <a href="https://github.com/chenle02/airy1-gumbel-lean/blob/main/LICENSE">Apache-2.0</a>
   </footer>
 </body>
 </html>
