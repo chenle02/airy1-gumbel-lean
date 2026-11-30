@@ -800,7 +800,7 @@ theorem qrTwoIntervalLaw_airy1_no_fdd_goe_input :
 
 **Axioms.** At most `Classical.choice`, `Quot.sound`, `propext` (what the build check records for the whole package).
 
-**Note.** Since v0.11.0, with no named input. The pointwise bound is in a two-constant form that implies (1.4) with C = max(C1, C2), K = max(K, 1/2) for u &gt;= 1. The sum is exported at Gumbel levels (N \* sum\_{j=2}^{m\_N} -&gt; 0), not as o(rho(M)) over j &lt;= floor(chi sqrt(2M)), as since v0.1.0. The general originals take the QR records.
+**Note.** Since v0.11.0, with no named input. The pointwise bound is in a two-constant form that implies (1.4) with C = max(C1, C2, 1), K = max(K, 1/2) for u &gt;= 1. The sum is exported at Gumbel levels (N \* sum\_{j=2}^{m\_N} -&gt; 0), not as o(rho(M)) over j &lt;= floor(chi sqrt(2M)), as since v0.1.0. The general originals take the QR records.
 
 ### Lemma 3.1: Two-interval determinant formula
 
