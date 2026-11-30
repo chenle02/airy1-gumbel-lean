@@ -565,7 +565,7 @@ and [`CITATION.cff`](CITATION.cff).
 Theorem 1.1 is proved for a constructed continuous Airy\_1 process under three named inputs, and since v0.10.0 under CubicStrongMixing only (GOELeftTail and Airy1FddPositive proved); Lemmas 4.1, 4.2, Proposition 4.3 and Remark 5.3 under further named inputs, each assumed. Lemmas 3.3-3.8 and B.1-B.6 are contrib results, outside only because rows name main-package claims.
 
 - Paper: *Gumbel Fluctuations of the Maximum of the Airy\_1 Process*, [arXiv:2611.23658v1](https://arxiv.org/abs/2611.23658v1).
-- Results listed: 24. In Lean with the paper's own hypotheses: 2; in Lean with extra hypotheses, named below: 10; not formalized: 12.
+- Results listed: 24. In Lean with the paper's own hypotheses: 4; in Lean with extra hypotheses, named below: 8; not formalized: 12.
 - Verified: 3 of the 12 result(s) in Lean.
 
 ## The paper's results in Lean
@@ -576,7 +576,7 @@ Theorem 1.1 is proved for a constructed continuous Airy\_1 process under three n
 
 **In the paper.** The statement is not quoted here; read it in the paper.
 
-**In Lean.** `Airy1GumbelAudit.Airy1Gumbel.gumbel_limit_continuum_real_normalized_airy1_final₂` in [Challenge.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Challenge.lean): the statement the proof was checked against (the proof is in a separate file, and a second checker confirmed it proves exactly this).
+**In Lean.** `Airy1GumbelAudit.Airy1Gumbel.gumbel_limit_continuum_real_normalized_airy1_final₂` in [Challenge.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Challenge.lean): the statement the proof was checked against (the proof is in a separate file, and a second checker confirmed it proves exactly this).
 
 ```lean
 theorem gumbel_limit_continuum_real_normalized_airy1_final₂
@@ -590,7 +590,7 @@ theorem gumbel_limit_continuum_real_normalized_airy1_final₂
               atTop (𝓝 (Real.exp (-Real.exp (-z))))
 ```
 
-**In Lean.** `Airy1GumbelAudit.Airy1Gumbel.gumbel_limit_continuum_real_normalized_airy1_final₂_coord` in [Challenge.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Challenge.lean): the statement the proof was checked against (the proof is in a separate file, and a second checker confirmed it proves exactly this).
+**In Lean.** `Airy1GumbelAudit.Airy1Gumbel.gumbel_limit_continuum_real_normalized_airy1_final₂_coord` in [Challenge.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Challenge.lean): the statement the proof was checked against (the proof is in a separate file, and a second checker confirmed it proves exactly this).
 
 ```lean
 theorem gumbel_limit_continuum_real_normalized_airy1_final₂_coord
@@ -616,7 +616,7 @@ theorem gumbel_limit_continuum_real_normalized_airy1_final₂_coord
 
 **In the paper.** The statement is not quoted here; read it in the paper.
 
-**In Lean.** `Airy1GumbelAudit.Airy1Gumbel.gumbel_limit_continuum_real_normalized_airy1_final₂_no_fdd_input` in [Challenge.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Challenge.lean): the statement the proof was checked against (the proof is in a separate file, and a second checker confirmed it proves exactly this).
+**In Lean.** `Airy1GumbelAudit.Airy1Gumbel.gumbel_limit_continuum_real_normalized_airy1_final₂_no_fdd_input` in [Challenge.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Challenge.lean): the statement the proof was checked against (the proof is in a separate file, and a second checker confirmed it proves exactly this).
 
 ```lean
 theorem gumbel_limit_continuum_real_normalized_airy1_final₂_no_fdd_input (hT : GOELeftTail) :
@@ -629,7 +629,7 @@ theorem gumbel_limit_continuum_real_normalized_airy1_final₂_no_fdd_input (hT :
               atTop (𝓝 (Real.exp (-Real.exp (-z))))
 ```
 
-**In Lean.** `Airy1GumbelAudit.Airy1Gumbel.airy1FddPositive_of_goeLeftTail` in [Challenge.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Challenge.lean): the statement the proof was checked against (the proof is in a separate file, and a second checker confirmed it proves exactly this).
+**In Lean.** `Airy1GumbelAudit.Airy1Gumbel.airy1FddPositive_of_goeLeftTail` in [Challenge.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Challenge.lean): the statement the proof was checked against (the proof is in a separate file, and a second checker confirmed it proves exactly this).
 
 ```lean
 theorem airy1FddPositive_of_goeLeftTail (hT : GOELeftTail) : Airy1FddPositive
@@ -647,7 +647,7 @@ theorem airy1FddPositive_of_goeLeftTail (hT : GOELeftTail) : Airy1FddPositive
 
 **In the paper.** The statement is not quoted here; read it in the paper.
 
-**In Lean.** `Airy1GumbelAudit.Airy1Gumbel.gumbel_limit_continuum_real_normalized_airy1_final₂_no_fdd_goe_input` in [Challenge.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Challenge.lean): the statement the proof was checked against (the proof is in a separate file, and a second checker confirmed it proves exactly this).
+**In Lean.** `Airy1GumbelAudit.Airy1Gumbel.gumbel_limit_continuum_real_normalized_airy1_final₂_no_fdd_goe_input` in [Challenge.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Challenge.lean): the statement the proof was checked against (the proof is in a separate file, and a second checker confirmed it proves exactly this).
 
 ```lean
 theorem gumbel_limit_continuum_real_normalized_airy1_final₂_no_fdd_goe_input :
@@ -660,13 +660,13 @@ theorem gumbel_limit_continuum_real_normalized_airy1_final₂_no_fdd_goe_input :
               atTop (𝓝 (Real.exp (-Real.exp (-z))))
 ```
 
-**In Lean.** `Airy1GumbelAudit.Airy1Gumbel.goeLeftTail_holds` in [Challenge.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Challenge.lean): the statement the proof was checked against (the proof is in a separate file, and a second checker confirmed it proves exactly this).
+**In Lean.** `Airy1GumbelAudit.Airy1Gumbel.goeLeftTail_holds` in [Challenge.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Challenge.lean): the statement the proof was checked against (the proof is in a separate file, and a second checker confirmed it proves exactly this).
 
 ```lean
 theorem goeLeftTail_holds : GOELeftTail
 ```
 
-**In Lean.** `Airy1GumbelAudit.Airy1Gumbel.airy1FddPositive_holds` in [Challenge.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Challenge.lean): the statement the proof was checked against (the proof is in a separate file, and a second checker confirmed it proves exactly this).
+**In Lean.** `Airy1GumbelAudit.Airy1Gumbel.airy1FddPositive_holds` in [Challenge.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Challenge.lean): the statement the proof was checked against (the proof is in a separate file, and a second checker confirmed it proves exactly this).
 
 ```lean
 theorem airy1FddPositive_holds : Airy1FddPositive
@@ -686,7 +686,7 @@ theorem airy1FddPositive_holds : Airy1FddPositive
 
 **In the paper.** The statement is not quoted here; read it in the paper.
 
-**In Lean.** `Airy1Gumbel.airy1Law_interval_tail_sub_traceLead_isLittleO_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/GOELeftTailCorollaries.lean).
+**In Lean.** `Airy1Gumbel.airy1Law_interval_tail_sub_traceLead_isLittleO_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/GOELeftTailCorollaries.lean).
 
 ```lean
 theorem airy1Law_interval_tail_sub_traceLead_isLittleO_no_fdd_goe_input
@@ -695,7 +695,7 @@ theorem airy1Law_interval_tail_sub_traceLead_isLittleO_no_fdd_goe_input
       - AiryConj.traceLead M T) =o[atTop] (fun M => AiryConj.rhoM M / M)
 ```
 
-**In Lean.** `Airy1Gumbel.airy1Law_sup_le_eq_fredholmDet'_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/GOELeftTailCorollaries.lean).
+**In Lean.** `Airy1Gumbel.airy1Law_sup_le_eq_fredholmDet'_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/GOELeftTailCorollaries.lean).
 
 ```lean
 theorem airy1Law_sup_le_eq_fredholmDet'_no_fdd_goe_input {x M T : ℝ}
@@ -715,90 +715,92 @@ theorem airy1Law_sup_le_eq_fredholmDet'_no_fdd_goe_input {x M T : ℝ}
 
 **Built, not compared.** Lean accepts the proof (the build passed), but its statement has not been compared by a second checker, which lean-pkg needs before it counts the result as verified.
 
-**Internal.** `airy1-gumbel-lean/touching-discharge`, `airy1-gumbel-lean/qr-block-laws-theorems`, `airy1-gumbel-lean/qrunitblocklaw-airy1-prime-no-fdd-goe-input`, `airy1-gumbel-lean/qrtwoblocklaw-airy1-prime-no-fdd-goe-input`: marked internal in `claims.yaml`, a step of the formalization rather than a result offered for reuse. An internal claim counts as verified only when the statement comparison judged its declaration, on the same evidence as any other result.
+**Internal.** `airy1-gumbel-lean/pair-adjacent-isequivalent-airy1-no-fdd-goe-input`, `airy1-gumbel-lean/touching-airy1-no-fdd-goe-input`, `airy1-gumbel-lean/qrunitblocklaw-airy1-prime-no-fdd-goe-input`, `airy1-gumbel-lean/qrtwoblocklaw-airy1-prime-no-fdd-goe-input`: marked internal in `claims.yaml`, a step of the formalization rather than a result offered for reuse. An internal claim counts as verified only when the statement comparison judged its declaration, on the same evidence as any other result.
 
 **In the paper.** The statement is not quoted here; read it in the paper.
 
-**In Lean.** `Airy1Gumbel.touching_of_QR` in [Airy1Gumbel/Touching.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/Touching.lean).
+**In Lean.** `Airy1Gumbel.pair_adjacent_isEquivalent_airy1_no_fdd_goe_input` in [Airy1Gumbel/QRComposedCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/QRComposedCorollaries.lean).
 
 ```lean
-theorem touching_of_QR {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
-    [IsProbabilityMeasure P] {Y : ℕ → Ω → ℝ} (Y_meas : ∀ j, Measurable (Y j))
-    (stat_marginal : ∀ (u : ℝ) (i : ℕ), P {ω | Y i ω > u} = P {ω | Y 0 ω > u})
-    (qr : QRUnitBlockLaw Y P) (qr₂ : QRTwoBlockLaw Y P) (z : ℝ) :
-    Tendsto (fun N : ℕ =>
-      (N : ℝ) * P.real {ω | Y 0 ω > gumbelU N z ∧ Y 1 ω > gumbelU N z}) atTop (𝓝 0)
+theorem pair_adjacent_isEquivalent_airy1_no_fdd_goe_input :
+    (fun u => (airy1Law airy1FddPositive_holds).real
+      {ω | airy1BlockMax airy1FddPositive_holds 0 ω > u ∧
+        airy1BlockMax airy1FddPositive_holds 1 ω > u}) ~[atTop] fun u => AiryConj.rhoM u / (4 * u)
 ```
 
-**In Lean.** `Airy1Gumbel.qrTwoBlockLaw_airy1` in [Airy1Gumbel/BlockLaw.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/BlockLaw.lean).
+**In Lean.** `Airy1Gumbel.touching_airy1_no_fdd_goe_input` in [Airy1Gumbel/QRComposedCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/QRComposedCorollaries.lean).
 
 ```lean
-theorem qrTwoBlockLaw_airy1 (h : Airy1FddPositive) (hT : GOELeftTail)
-    (hK₂ : ∀ M > 0, AiryFdd.MeshHittingLimit M 2) :
-    QRTwoBlockLaw (airy1BlockMax h) (airy1Law h)
+theorem touching_airy1_no_fdd_goe_input (z : ℝ) :
+    Tendsto (fun N : ℕ => (N : ℝ) * (airy1Law airy1FddPositive_holds).real
+      {ω | airy1BlockMax airy1FddPositive_holds 0 ω > gumbelU N z ∧
+        airy1BlockMax airy1FddPositive_holds 1 ω > gumbelU N z}) atTop (𝓝 0)
 ```
 
-**In Lean.** `Airy1Gumbel.qrUnitBlockLaw_airy1'_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/GOELeftTailCorollaries.lean).
+**In Lean.** `Airy1Gumbel.qrUnitBlockLaw_airy1'_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/GOELeftTailCorollaries.lean).
 
 ```lean
 theorem qrUnitBlockLaw_airy1'_no_fdd_goe_input :
     QRUnitBlockLaw (airy1BlockMax airy1FddPositive_holds) (airy1Law airy1FddPositive_holds)
 ```
 
-**In Lean.** `Airy1Gumbel.qrTwoBlockLaw_airy1'_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/GOELeftTailCorollaries.lean).
+**In Lean.** `Airy1Gumbel.qrTwoBlockLaw_airy1'_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/GOELeftTailCorollaries.lean).
 
 ```lean
 theorem qrTwoBlockLaw_airy1'_no_fdd_goe_input :
     QRTwoBlockLaw (airy1BlockMax airy1FddPositive_holds) (airy1Law airy1FddPositive_holds)
 ```
 
-**Hypotheses.** The paper's, plus these, which the Lean statement assumes and the paper proves or assumes elsewhere: Airy1FddPositive and GOELeftTail, for the one- and two-block laws of the constructed process; since v0.10.0 both are proved, and the two \_no\_fdd\_goe\_input corollaries take no input; QRUnitBlockLaw and QRTwoBlockLaw, hypotheses of touching\_of\_QR (the corollary for a general process).
+**Hypotheses.** The paper's own: the Lean statement assumes nothing the paper does not.
 
 **Axioms.** At most `Classical.choice`, `Quot.sound`, `propext` (what the build check records for the whole package).
 
-**Note.** Not reclassified: no single input-free theorem states the corollary for the constructed process. touching\_of\_QR takes QRUnitBlockLaw and QRTwoBlockLaw; for the constructed process both laws are proved with no input (\_no\_fdd\_goe\_input corollaries), but their composition is not a stated claim. qrTwoBlockLaw\_airy1 also takes MeshHittingLimit.
+**Note.** Since v0.11.0, with no named input. Joint form P(Y0 &gt; M, Y1 &gt; M) \~ rho(M)/(4M) (pair\_adjacent\_isEquivalent\_airy1\_no\_fdd\_goe\_input); the conditional 1/(4M), the paper's in particular, follows with the input-free one-block tail and is not a separate claim. touching\_airy1\_no\_fdd\_goe\_input is the Section 5 estimate. The general originals take the QR records.
 
 ### Proposition 1.4: Separated blocks
 
 **Built, not compared.** Lean accepts the proof (the build passed), but its statement has not been compared by a second checker, which lean-pkg needs before it counts the result as verified.
 
-**Internal.** `airy1-gumbel-lean/separated-discharge`, `airy1-gumbel-lean/qr-two-interval-law-theorem`, `airy1-gumbel-lean/qrtwointervallaw-airy1-no-fdd-goe-input`: marked internal in `claims.yaml`, a step of the formalization rather than a result offered for reuse. An internal claim counts as verified only when the statement comparison judged its declaration, on the same evidence as any other result.
+**Internal.** `airy1-gumbel-lean/separated-pair-bound-airy1-no-fdd-goe-input`, `airy1-gumbel-lean/separated-airy1-no-fdd-goe-input`, `airy1-gumbel-lean/qrtwointervallaw-airy1-no-fdd-goe-input`: marked internal in `claims.yaml`, a step of the formalization rather than a result offered for reuse. An internal claim counts as verified only when the statement comparison judged its declaration, on the same evidence as any other result.
 
 **In the paper.** The statement is not quoted here; read it in the paper.
 
-**In Lean.** `Airy1Gumbel.separated_of_QR` in [Airy1Gumbel/Separated.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/Separated.lean).
+**In Lean.** `Airy1Gumbel.separated_pair_bound_airy1_no_fdd_goe_input` in [Airy1Gumbel/QRComposedCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/QRComposedCorollaries.lean).
 
 ```lean
-theorem separated_of_QR {Ω : Type*} [MeasurableSpace Ω] {P : Measure Ω}
-    [IsProbabilityMeasure P] {Y : ℕ → Ω → ℝ} (Y_meas : ∀ j, Measurable (Y j))
-    (stat_marginal : ∀ (u : ℝ) (i : ℕ), P {ω | Y i ω > u} = P {ω | Y 0 ω > u})
-    (qr : QRUnitBlockLaw Y P) (two : QRTwoIntervalLaw Y P) :
+theorem separated_pair_bound_airy1_no_fdd_goe_input {χ : ℝ} (hχ0 : 0 < χ) (hχ1 : χ < 1) :
+    ∃ C₁ K C₂ : ℝ, 0 ≤ C₁ ∧ 0 ≤ K ∧ 0 ≤ C₂ ∧ ∀ᶠ u in atTop, 1 ≤ u ∧
+      ∀ r : ℕ, 1 ≤ r → (r : ℝ) ≤ χ * Real.sqrt (2 * u) →
+        (airy1Law airy1FddPositive_holds).real
+          {ω | airy1BlockMax airy1FddPositive_holds 0 ω > u ∧
+            airy1BlockMax airy1FddPositive_holds (r + 1) ω > u} ≤
+          C₁ * u ^ K * ((1 + (r : ℝ)) ^ K * Real.exp (-2 * ((4 * Real.sqrt 2 / 3) * u ^ (3 / 2 : ℝ)))) +
+          C₂ * u ^ (1 / 2 : ℝ) * ((1 + (r : ℝ)) ^ (1 / 2 : ℝ) * Real.exp (-AiryConj.saddleJ u r))
+```
+
+**In Lean.** `Airy1Gumbel.separated_airy1_no_fdd_goe_input` in [Airy1Gumbel/QRComposedCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/QRComposedCorollaries.lean).
+
+```lean
+theorem separated_airy1_no_fdd_goe_input :
     ∀ (z χ : ℝ), (1 / 2) ^ ((1 : ℝ) / 3) < χ → χ < 1 →
-      Tendsto (fun N : ℕ =>
-        (N : ℝ) * ∑ j ∈ Finset.Icc 2 (mN χ z N),
-          P.real {ω | Y 0 ω > gumbelU N z ∧ Y j ω > gumbelU N z}) atTop (𝓝 0)
+      Tendsto (fun N : ℕ => (N : ℝ) * ∑ j ∈ Finset.Icc 2 (mN χ z N),
+        (airy1Law airy1FddPositive_holds).real
+          {ω | airy1BlockMax airy1FddPositive_holds 0 ω > gumbelU N z ∧
+            airy1BlockMax airy1FddPositive_holds j ω > gumbelU N z}) atTop (𝓝 0)
 ```
 
-**In Lean.** `Airy1Gumbel.qrTwoIntervalLaw_airy1` in [Airy1Gumbel/TwoIntervalLaw.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/TwoIntervalLaw.lean).
-
-```lean
-theorem qrTwoIntervalLaw_airy1 (h : Airy1FddPositive) (hT : GOELeftTail) :
-    QRTwoIntervalLaw (airy1BlockMax h) (airy1Law h) where
-  law
-```
-
-**In Lean.** `Airy1Gumbel.qrTwoIntervalLaw_airy1_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/GOELeftTailCorollaries.lean).
+**In Lean.** `Airy1Gumbel.qrTwoIntervalLaw_airy1_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/GOELeftTailCorollaries.lean).
 
 ```lean
 theorem qrTwoIntervalLaw_airy1_no_fdd_goe_input :
     QRTwoIntervalLaw (airy1BlockMax airy1FddPositive_holds) (airy1Law airy1FddPositive_holds)
 ```
 
-**Hypotheses.** The paper's, plus these, which the Lean statement assumes and the paper proves or assumes elsewhere: Airy1FddPositive and GOELeftTail, for the unit-block and two-interval laws of the constructed process; since v0.10.0 both are proved, and the \_no\_fdd\_goe\_input corollary takes no input; QRUnitBlockLaw and QRTwoIntervalLaw, hypotheses of separated\_of\_QR (the proposition for a general process).
+**Hypotheses.** The paper's own: the Lean statement assumes nothing the paper does not.
 
 **Axioms.** At most `Classical.choice`, `Quot.sound`, `propext` (what the build check records for the whole package).
 
-**Note.** Not reclassified: no single input-free theorem states the proposition for the constructed process. separated\_of\_QR takes QRUnitBlockLaw and QRTwoIntervalLaw; for the constructed process both laws are proved with no input (\_no\_fdd\_goe\_input corollaries), but their composition is not a stated claim.
+**Note.** Since v0.11.0, with no named input. The pointwise bound is in a two-constant form that implies (1.4) with C = max(C1, C2), K = max(K, 1/2) for u &gt;= 1. The sum is exported at Gumbel levels (N \* sum\_{j=2}^{m\_N} -&gt; 0), not as o(rho(M)) over j &lt;= floor(chi sqrt(2M)), as since v0.1.0. The general originals take the QR records.
 
 ### Lemma 3.1: Two-interval determinant formula
 
@@ -808,7 +810,7 @@ theorem qrTwoIntervalLaw_airy1_no_fdd_goe_input :
 
 **In the paper.** The statement is not quoted here; read it in the paper.
 
-**In Lean.** `Airy1Gumbel.airy1Law_two_blocks_le_eq_fredholmDet_of_length_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/GOELeftTailCorollaries.lean).
+**In Lean.** `Airy1Gumbel.airy1Law_two_blocks_le_eq_fredholmDet_of_length_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/GOELeftTailCorollaries.lean).
 
 ```lean
 theorem airy1Law_two_blocks_le_eq_fredholmDet_of_length_no_fdd_goe_input
@@ -820,7 +822,7 @@ theorem airy1Law_two_blocks_le_eq_fredholmDet_of_length_no_fdd_goe_input
           (HilbertSchmidt.kernelOperator (AiryFdd.memLp_kcupKerT_of_length hT hr hM ha)) 1
 ```
 
-**In Lean.** `Airy1Gumbel.airy1Law_two_blocks_le_eq_fredholmDet_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/GOELeftTailCorollaries.lean).
+**In Lean.** `Airy1Gumbel.airy1Law_two_blocks_le_eq_fredholmDet_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/GOELeftTailCorollaries.lean).
 
 ```lean
 theorem airy1Law_two_blocks_le_eq_fredholmDet_no_fdd_goe_input
@@ -831,7 +833,7 @@ theorem airy1Law_two_blocks_le_eq_fredholmDet_no_fdd_goe_input
           (HilbertSchmidt.kernelOperator (AiryTwoInt.memLp_kcupKerT hr hM ha)) 1
 ```
 
-**In Lean.** `Airy1Gumbel.qrTwoIntervalLaw_airy1_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/GOELeftTailCorollaries.lean).
+**In Lean.** `Airy1Gumbel.qrTwoIntervalLaw_airy1_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/GOELeftTailCorollaries.lean).
 
 ```lean
 theorem qrTwoIntervalLaw_airy1_no_fdd_goe_input :
@@ -852,7 +854,7 @@ theorem qrTwoIntervalLaw_airy1_no_fdd_goe_input :
 
 **In the paper.** The statement is not quoted here; read it in the paper.
 
-**In Lean.** `Airy1Gumbel.block_modulus_airy1` in [Airy1Gumbel/BlockModulus.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/BlockModulus.lean).
+**In Lean.** `Airy1Gumbel.block_modulus_airy1` in [Airy1Gumbel/BlockModulus.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/BlockModulus.lean).
 
 ```lean
 theorem block_modulus_airy1 (h : Airy1FddPositive) (hT : GOELeftTail)
@@ -865,9 +867,9 @@ theorem block_modulus_airy1 (h : Airy1FddPositive) (hT : GOELeftTail)
           ≤ C * δ⁻¹ * Real.exp (-c * δ ^ (-(1 / 2 : ℝ)))
 ```
 
-**In Lean.** `Airy1Gumbel.NonnegativeWindowModulusEstimate` in [Airy1Gumbel/BlockModulus.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/BlockModulus.lean). Its statement could not be read reliably from the source; open the file to read it.
+**In Lean.** `Airy1Gumbel.NonnegativeWindowModulusEstimate` in [Airy1Gumbel/BlockModulus.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/BlockModulus.lean). Its statement could not be read reliably from the source; open the file to read it.
 
-**In Lean.** `Airy1Gumbel.nonnegativeWindowModulusEstimate_const` in [Airy1Gumbel/BlockModulus.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/BlockModulus.lean).
+**In Lean.** `Airy1Gumbel.nonnegativeWindowModulusEstimate_const` in [Airy1Gumbel/BlockModulus.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/BlockModulus.lean).
 
 ```lean
 theorem nonnegativeWindowModulusEstimate_const {Ω : Type*} [MeasurableSpace Ω]
@@ -875,7 +877,7 @@ theorem nonnegativeWindowModulusEstimate_const {Ω : Type*} [MeasurableSpace Ω]
     Nonempty (NonnegativeWindowModulusEstimate P (fun (_ : ℝ) (_ : Ω) => (0 : ℝ)))
 ```
 
-**In Lean.** `Airy1Gumbel.isEmpty_nonnegativeWindowModulusEstimate_sq` in [Airy1Gumbel/BlockModulus.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/BlockModulus.lean).
+**In Lean.** `Airy1Gumbel.isEmpty_nonnegativeWindowModulusEstimate_sq` in [Airy1Gumbel/BlockModulus.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/BlockModulus.lean).
 
 ```lean
 theorem isEmpty_nonnegativeWindowModulusEstimate_sq {Ω : Type*} [MeasurableSpace Ω]
@@ -883,7 +885,7 @@ theorem isEmpty_nonnegativeWindowModulusEstimate_sq {Ω : Type*} [MeasurableSpac
     IsEmpty (NonnegativeWindowModulusEstimate P (fun (t : ℝ) (_ : Ω) => t ^ 2))
 ```
 
-**In Lean.** `Airy1Gumbel.block_modulus_airy1_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/GOELeftTailCorollaries.lean).
+**In Lean.** `Airy1Gumbel.block_modulus_airy1_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/GOELeftTailCorollaries.lean).
 
 ```lean
 theorem block_modulus_airy1_no_fdd_goe_input
@@ -910,7 +912,7 @@ theorem block_modulus_airy1_no_fdd_goe_input
 
 **In the paper.** The statement is not quoted here; read it in the paper.
 
-**In Lean.** `Airy1Gumbel.tail_sensitive_newman_airy1` in [Airy1Gumbel/TailSensitiveNewman.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/TailSensitiveNewman.lean).
+**In Lean.** `Airy1Gumbel.tail_sensitive_newman_airy1` in [Airy1Gumbel/TailSensitiveNewman.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/TailSensitiveNewman.lean).
 
 ```lean
 theorem tail_sensitive_newman_airy1 (h : Airy1FddPositive) (hT : GOELeftTail)
@@ -921,14 +923,14 @@ theorem tail_sensitive_newman_airy1 (h : Airy1FddPositive) (hT : GOELeftTail)
           C * u * covariance (airy1ContR h 0) (airy1ContR h d) (airy1Law h)
 ```
 
-**In Lean.** `Airy1Gumbel.memLp_two_airy1ContR` in [Airy1Gumbel/TailSensitiveNewman.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/TailSensitiveNewman.lean).
+**In Lean.** `Airy1Gumbel.memLp_two_airy1ContR` in [Airy1Gumbel/TailSensitiveNewman.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/TailSensitiveNewman.lean).
 
 ```lean
 theorem memLp_two_airy1ContR (h : Airy1FddPositive) (hT : GOELeftTail) (t : ℝ) :
     MemLp (airy1ContR h t) 2 (airy1Law h)
 ```
 
-**In Lean.** `Airy1Gumbel.one_point_tail_shift_le_airy1` in [Airy1Gumbel/TailSensitiveNewman.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/TailSensitiveNewman.lean).
+**In Lean.** `Airy1Gumbel.one_point_tail_shift_le_airy1` in [Airy1Gumbel/TailSensitiveNewman.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/TailSensitiveNewman.lean).
 
 ```lean
 theorem one_point_tail_shift_le_airy1 (h : Airy1FddPositive) (hT : GOELeftTail) :
@@ -937,7 +939,7 @@ theorem one_point_tail_shift_le_airy1 (h : Airy1FddPositive) (hT : GOELeftTail) 
         ≤ K * (airy1Law h).real {f | u < airy1ContR h 0 f}
 ```
 
-**In Lean.** `Airy1Gumbel.one_point_tail_profile_bounds_airy1` in [Airy1Gumbel/TailSensitiveNewman.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/TailSensitiveNewman.lean).
+**In Lean.** `Airy1Gumbel.one_point_tail_profile_bounds_airy1` in [Airy1Gumbel/TailSensitiveNewman.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/TailSensitiveNewman.lean).
 
 ```lean
 theorem one_point_tail_profile_bounds_airy1 (h : Airy1FddPositive) (hT : GOELeftTail) :
@@ -948,7 +950,7 @@ theorem one_point_tail_profile_bounds_airy1 (h : Airy1FddPositive) (hT : GOELeft
         (airy1Law h).real {f | u < airy1ContR h 0 f} ≤ B * (AiryConj.rhoM u / u)
 ```
 
-**In Lean.** `Airy1Gumbel.goe_singleton_right_tail_sub_profile_isLittleO` in [Airy1Gumbel/TailSensitiveNewman.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/TailSensitiveNewman.lean).
+**In Lean.** `Airy1Gumbel.goe_singleton_right_tail_sub_profile_isLittleO` in [Airy1Gumbel/TailSensitiveNewman.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/TailSensitiveNewman.lean).
 
 ```lean
 theorem goe_singleton_right_tail_sub_profile_isLittleO :
@@ -956,7 +958,7 @@ theorem goe_singleton_right_tail_sub_profile_isLittleO :
       AiryConj.rhoM u / (8 * u)) =o[atTop] (fun u => AiryConj.rhoM u / u)
 ```
 
-**In Lean.** `Airy1Gumbel.trace_goeOp_eq_half_integral` in [Airy1Gumbel/TailSensitiveNewman.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/TailSensitiveNewman.lean).
+**In Lean.** `Airy1Gumbel.trace_goeOp_eq_half_integral` in [Airy1Gumbel/TailSensitiveNewman.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/TailSensitiveNewman.lean).
 
 ```lean
 theorem trace_goeOp_eq_half_integral (u : ℝ) :
@@ -964,7 +966,7 @@ theorem trace_goeOp_eq_half_integral (u : ℝ) :
       (1 / 2 : ℝ) * (∫ x in Ioi (2 * u), airyAiReal x)
 ```
 
-**In Lean.** `Airy1Gumbel.tail_sensitive_newman_airy1_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/GOELeftTailCorollaries.lean).
+**In Lean.** `Airy1Gumbel.tail_sensitive_newman_airy1_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/GOELeftTailCorollaries.lean).
 
 ```lean
 theorem tail_sensitive_newman_airy1_no_fdd_goe_input
@@ -989,7 +991,7 @@ theorem tail_sensitive_newman_airy1_no_fdd_goe_input
 
 **In the paper.** The statement is not quoted here; read it in the paper.
 
-**In Lean.** `Airy1Gumbel.mesoscopic_sum_airy1` in [Airy1Gumbel/MesoscopicStandalone.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/MesoscopicStandalone.lean).
+**In Lean.** `Airy1Gumbel.mesoscopic_sum_airy1` in [Airy1Gumbel/MesoscopicStandalone.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/MesoscopicStandalone.lean).
 
 ```lean
 theorem mesoscopic_sum_airy1 (h : Airy1FddPositive) (hT : GOELeftTail)
@@ -1004,7 +1006,7 @@ theorem mesoscopic_sum_airy1 (h : Airy1FddPositive) (hT : GOELeftTail)
       =o[atTop] AiryConj.rhoM
 ```
 
-**In Lean.** `Airy1Gumbel.block_pair_grid_cover_airy1` in [Airy1Gumbel/MesoscopicStandalone.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/MesoscopicStandalone.lean).
+**In Lean.** `Airy1Gumbel.block_pair_grid_cover_airy1` in [Airy1Gumbel/MesoscopicStandalone.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/MesoscopicStandalone.lean).
 
 ```lean
 theorem block_pair_grid_cover_airy1 (h : Airy1FddPositive) (j n : ℕ) (hn : 0 < n)
@@ -1017,7 +1019,7 @@ theorem block_pair_grid_cover_airy1 (h : Airy1FddPositive) (j n : ℕ) (hn : 0 <
           M - 1 < airy1ContR h (gridPt j n k') f}
 ```
 
-**In Lean.** `Airy1Gumbel.one_point_tail_minus_one_airy1` in [Airy1Gumbel/MesoscopicStandalone.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/MesoscopicStandalone.lean).
+**In Lean.** `Airy1Gumbel.one_point_tail_minus_one_airy1` in [Airy1Gumbel/MesoscopicStandalone.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/MesoscopicStandalone.lean).
 
 ```lean
 theorem one_point_tail_minus_one_airy1 (h : Airy1FddPositive) (hT : GOELeftTail) :
@@ -1028,7 +1030,7 @@ theorem one_point_tail_minus_one_airy1 (h : Airy1FddPositive) (hT : GOELeftTail)
             Real.exp (-AiryConj.kappaC * M ^ (3 / 2 : ℝ) + E * Real.sqrt M)
 ```
 
-**In Lean.** `Airy1Gumbel.block_oscillation_probability_shift_airy1` in [Airy1Gumbel/MesoscopicStandalone.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/MesoscopicStandalone.lean).
+**In Lean.** `Airy1Gumbel.block_oscillation_probability_shift_airy1` in [Airy1Gumbel/MesoscopicStandalone.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/MesoscopicStandalone.lean).
 
 ```lean
 theorem block_oscillation_probability_shift_airy1 (h : Airy1FddPositive) (hT : GOELeftTail)
@@ -1037,9 +1039,9 @@ theorem block_oscillation_probability_shift_airy1 (h : Airy1FddPositive) (hT : G
       (airy1Law h).real (unit_block_oscillation_event h 0 δ)
 ```
 
-**In Lean.** `Airy1Gumbel.unit_block_oscillation_event` in [Airy1Gumbel/MesoscopicStandalone.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/MesoscopicStandalone.lean). Its statement could not be read reliably from the source; open the file to read it.
+**In Lean.** `Airy1Gumbel.unit_block_oscillation_event` in [Airy1Gumbel/MesoscopicStandalone.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/MesoscopicStandalone.lean). Its statement could not be read reliably from the source; open the file to read it.
 
-**In Lean.** `Airy1Gumbel.mesoscopic_sum_airy1_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/GOELeftTailCorollaries.lean).
+**In Lean.** `Airy1Gumbel.mesoscopic_sum_airy1_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/GOELeftTailCorollaries.lean).
 
 ```lean
 theorem mesoscopic_sum_airy1_no_fdd_goe_input
@@ -1054,7 +1056,7 @@ theorem mesoscopic_sum_airy1_no_fdd_goe_input
       =o[atTop] AiryConj.rhoM
 ```
 
-**In Lean.** `Airy1Gumbel.block_pair_grid_cover_airy1_no_fdd_input_no_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/GOELeftTailCorollaries.lean).
+**In Lean.** `Airy1Gumbel.block_pair_grid_cover_airy1_no_fdd_input_no_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/GOELeftTailCorollaries.lean).
 
 ```lean
 theorem block_pair_grid_cover_airy1_no_fdd_input_no_goe_input
@@ -1068,7 +1070,7 @@ theorem block_pair_grid_cover_airy1_no_fdd_input_no_goe_input
           M - 1 < airy1ContR (airy1FddPositive_of_goeLeftTail goeLeftTail_holds) (gridPt j n k') f}
 ```
 
-**In Lean.** `Airy1Gumbel.one_point_tail_minus_one_airy1_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/GOELeftTailCorollaries.lean).
+**In Lean.** `Airy1Gumbel.one_point_tail_minus_one_airy1_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/GOELeftTailCorollaries.lean).
 
 ```lean
 theorem one_point_tail_minus_one_airy1_no_fdd_goe_input :
@@ -1093,14 +1095,14 @@ theorem one_point_tail_minus_one_airy1_no_fdd_goe_input :
 
 **In the paper.** The statement is not quoted here; read it in the paper.
 
-**In Lean.** `Airy1Gumbel.airyH_gumbelA` in [Airy1Gumbel/Normalization.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/Normalization.lean).
+**In Lean.** `Airy1Gumbel.airyH_gumbelA` in [Airy1Gumbel/Normalization.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/Normalization.lean).
 
 ```lean
 theorem airyH_gumbelA :
     Tendsto (fun N : ℕ => airyH (gumbelA N) - Real.log N) atTop (𝓝 0)
 ```
 
-**In Lean.** `Airy1Gumbel.gumbel_normalization` in [Airy1Gumbel/Normalization.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/Normalization.lean).
+**In Lean.** `Airy1Gumbel.gumbel_normalization` in [Airy1Gumbel/Normalization.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/Normalization.lean).
 
 ```lean
 theorem gumbel_normalization (z : ℝ) :
@@ -1108,7 +1110,7 @@ theorem gumbel_normalization (z : ℝ) :
       atTop (𝓝 (Real.exp (-z)))
 ```
 
-**In Lean.** `Airy1Gumbel.decouple_of_CubicStrongMixing` in [Airy1Gumbel/MixingRecord.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/MixingRecord.lean).
+**In Lean.** `Airy1Gumbel.decouple_of_CubicStrongMixing` in [Airy1Gumbel/MixingRecord.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/MixingRecord.lean).
 
 ```lean
 theorem decouple_of_CubicStrongMixing (M : CubicStrongMixing X) (C : Airy1ContinuousMax P)
@@ -1120,7 +1122,7 @@ theorem decouple_of_CubicStrongMixing (M : CubicStrongMixing X) (C : Airy1Contin
         ≤ M.alphaY q
 ```
 
-**In Lean.** `Airy1Gumbel.Airy1BlockExtremes.gumbel_limit` in [Airy1Gumbel/GumbelLimit.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/GumbelLimit.lean).
+**In Lean.** `Airy1Gumbel.Airy1BlockExtremes.gumbel_limit` in [Airy1Gumbel/GumbelLimit.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/GumbelLimit.lean).
 
 ```lean
 theorem Airy1BlockExtremes.gumbel_limit
@@ -1130,7 +1132,7 @@ theorem Airy1BlockExtremes.gumbel_limit
       atTop (𝓝 (Real.exp (-Real.exp (-z))))
 ```
 
-**In Lean.** `Airy1Gumbel.mesoscopic_of_boundsTP` in [Airy1Gumbel/MesoscopicTP.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/MesoscopicTP.lean).
+**In Lean.** `Airy1Gumbel.mesoscopic_of_boundsTP` in [Airy1Gumbel/MesoscopicTP.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/MesoscopicTP.lean).
 
 ```lean
 theorem mesoscopic_of_boundsTP {Y : ℕ → Ω → ℝ} {W : ℝ → Ω → ℝ}
@@ -1153,7 +1155,7 @@ theorem mesoscopic_of_boundsTP {Y : ℕ → Ω → ℝ} {W : ℝ → Ω → ℝ}
 
 **In the paper.** The statement is not quoted here; read it in the paper.
 
-**In Lean.** `Airy1Gumbel.gumbel_limit_continuum_airy1_ferrariLiu` in [Airy1Gumbel/FerrariLiuRoute.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/FerrariLiuRoute.lean).
+**In Lean.** `Airy1Gumbel.gumbel_limit_continuum_airy1_ferrariLiu` in [Airy1Gumbel/FerrariLiuRoute.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/FerrariLiuRoute.lean).
 
 ```lean
 theorem gumbel_limit_continuum_airy1_ferrariLiu
@@ -1164,9 +1166,9 @@ theorem gumbel_limit_continuum_airy1_ferrariLiu
       atTop (𝓝 (Real.exp (-Real.exp (-z))))
 ```
 
-**In Lean.** `Airy1Gumbel.FerrariLiuPersistence` in [Airy1Gumbel/FerrariLiuRoute.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/FerrariLiuRoute.lean). Its statement could not be read reliably from the source; open the file to read it.
+**In Lean.** `Airy1Gumbel.FerrariLiuPersistence` in [Airy1Gumbel/FerrariLiuRoute.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/FerrariLiuRoute.lean). Its statement could not be read reliably from the source; open the file to read it.
 
-**In Lean.** `Airy1Gumbel.ferrariLiu_remainders` in [Airy1Gumbel/FerrariLiuRoute.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/FerrariLiuRoute.lean).
+**In Lean.** `Airy1Gumbel.ferrariLiu_remainders` in [Airy1Gumbel/FerrariLiuRoute.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/FerrariLiuRoute.lean).
 
 ```lean
 theorem ferrariLiu_remainders {Ω : Type*} [MeasurableSpace Ω]
@@ -1178,7 +1180,7 @@ theorem ferrariLiu_remainders {Ω : Type*} [MeasurableSpace Ω]
           |FL.E c L| ≤ C * Real.exp (-(δ * L))
 ```
 
-**In Lean.** `Airy1Gumbel.ferrariLiuKappa_gumbel_normalization` in [Airy1Gumbel/FerrariLiuRoute.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/FerrariLiuRoute.lean).
+**In Lean.** `Airy1Gumbel.ferrariLiuKappa_gumbel_normalization` in [Airy1Gumbel/FerrariLiuRoute.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/FerrariLiuRoute.lean).
 
 ```lean
 theorem ferrariLiuKappa_gumbel_normalization (z : ℝ) :
@@ -1186,14 +1188,14 @@ theorem ferrariLiuKappa_gumbel_normalization (z : ℝ) :
       atTop (𝓝 (Real.exp (-z)))
 ```
 
-**In Lean.** `Airy1Gumbel.ferrariLiuKappa_div_rhoM_tendsto` in [Airy1Gumbel/FerrariLiuRoute.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/FerrariLiuRoute.lean).
+**In Lean.** `Airy1Gumbel.ferrariLiuKappa_div_rhoM_tendsto` in [Airy1Gumbel/FerrariLiuRoute.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/FerrariLiuRoute.lean).
 
 ```lean
 theorem ferrariLiuKappa_div_rhoM_tendsto :
     Tendsto (fun c : ℝ => ferrariLiuKappa c / AiryConj.rhoM c) atTop (𝓝 1)
 ```
 
-**In Lean.** `Airy1Gumbel.gumbel_limit_continuum_airy1_ferrariLiu_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/11349ebac13b451db1f1118afeae70da31f6a9b6/Airy1Gumbel/GOELeftTailCorollaries.lean).
+**In Lean.** `Airy1Gumbel.gumbel_limit_continuum_airy1_ferrariLiu_no_fdd_goe_input` in [Airy1Gumbel/GOELeftTailCorollaries.lean](https://github.com/chenle02/airy1-gumbel-lean/blob/b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878/Airy1Gumbel/GOELeftTailCorollaries.lean).
 
 ```lean
 theorem gumbel_limit_continuum_airy1_ferrariLiu_no_fdd_goe_input
@@ -1234,17 +1236,17 @@ The full account of what each check covers and what it takes on trust is lean-pk
 
 ## How this was checked
 
-- lean-pkg's claims ledger: **ready**, every required claim is closed by the recorded receipts; 7 of 7 required claim(s) verified (`sha256:f3c7351fc5fd994e…`).
-- Build check (`lean-pkg gate`) at commit `11349ebac13b`: `sorry` count 0; axioms used: `Classical.choice`, `Quot.sound`, `propext`.
-- Axioms of every claim: read from the built environment (Lean's `collectAxioms`) for all 159 claim(s) in `claims.yaml`, not only the theorems the build prints; none uses an axiom beyond `propext`, `Quot.sound` and `Classical.choice`.
-- Statement comparison (comparator) at commit `11349ebac13b`: 1 configuration(s), 7 theorem(s) compared (each Challenge statement against its Solution proof); permitted axioms: `Classical.choice`, `Quot.sound`, `propext`; definitions compared by name only: none.
+- lean-pkg's claims ledger: **ready**, every required claim is closed by the recorded receipts; 7 of 7 required claim(s) verified (`sha256:1199f793c8e7f74f…`).
+- Build check (`lean-pkg gate`) at commit `b8fd0a4e381d`: `sorry` count 0; axioms used: `Classical.choice`, `Quot.sound`, `propext`.
+- Axioms of every claim: read from the built environment (Lean's `collectAxioms`) for all 163 claim(s) in `claims.yaml`, not only the theorems the build prints; none uses an axiom beyond `propext`, `Quot.sound` and `Classical.choice`.
+- Statement comparison (comparator) at commit `b8fd0a4e381d`: 1 configuration(s), 7 theorem(s) compared (each Challenge statement against its Solution proof); permitted axioms: `Classical.choice`, `Quot.sound`, `propext`; definitions compared by name only: none.
 
 ### Receipts
 
 | Receipt | Check | Commit | Date | Job | SHA-256 |
 |---|---|---|---|---|---|
-| `.lean-receipts/11349ebac13b-comparator.json` (used here) | statement comparison | `11349ebac13b` | 2026-11-30 | — | `b031d129036ce76c2846e3287ad29e52a2da6a9786bfc263222776e5723e1279` |
-| `.lean-receipts/11349ebac13b-systemd-user-airy1-v0101-main-verify.service-3bdfc6f2ad714936894f810a1588413f-h-f985343177f7.json` (used here) | build | `11349ebac13b` | 2026-11-30 | — | `9c1504396eb36e212274883812d10c507e24d8e18547100c56199eabdf1d6545` |
+| `.lean-receipts/11349ebac13b-comparator.json` | statement comparison | `11349ebac13b` | 2026-11-30 | — | `b031d129036ce76c2846e3287ad29e52a2da6a9786bfc263222776e5723e1279` |
+| `.lean-receipts/11349ebac13b-systemd-user-airy1-v0101-main-verify.service-3bdfc6f2ad714936894f810a1588413f-h-f985343177f7.json` | build | `11349ebac13b` | 2026-11-30 | — | `9c1504396eb36e212274883812d10c507e24d8e18547100c56199eabdf1d6545` |
 | `.lean-receipts/19901ea8b3fe-systemd-user-airy1-gumbel-lean-verify.service-0ebf95d044bb440482efe94120401c18-h-f985343177f7.json` | build | `19901ea8b3fe` | 2026-11-20 | — | `1a6c1ec5f03436f64683563735165e027679053e90a2a5bb3a74822eee8dc9c1` |
 | `.lean-receipts/33d81943f406-comparator.json` | statement comparison | `33d81943f406` | 2026-11-21 | — | `2bea2d74fd5abf27ffc211e56e7497faefab88db9d08d2a38a48b874e45d6b0f` |
 | `.lean-receipts/33d81943f406-systemd-user-airy1-v040-main-verify.service-80fdf618b1ee4191a2783cb37149f438-h-f985343177f7.json` | build | `33d81943f406` | 2026-11-21 | — | `5e281770ca82b443ed37f1cb445793a83f97f72ef258aeb18f2f047544d560ad` |
@@ -1270,6 +1272,8 @@ The full account of what each check covers and what it takes on trust is lean-pk
 | `.lean-receipts/a1bff15de04d-systemd-user-airy1-gumbel-lean-verify.service-c2a663d5bb35493f8c24c9e801073dac-h-f985343177f7.json` | build | `a1bff15de04d` | 2026-11-20 | — | `a635d001a22e7a74a45a8cdecf972122d61c938810deb6d0247ef99e740d5497` |
 | `.lean-receipts/b098667dfbf3-comparator.json` | statement comparison | `b098667dfbf3` | 2026-11-20 | — | `0f0556b5cac93393f4f9ff7871c52c201e9a79ed1095305c7569e5ca92e7e45b` |
 | `.lean-receipts/b098667dfbf3-systemd-user-airy1-v030-main-verify.service-b10c1e8c2d7745c299491cb3d15d6e51-h-f985343177f7.json` | build | `b098667dfbf3` | 2026-11-20 | — | `a313cce2332f72081bb38774cc6229dacddc13ed8e41256ca1a4412715566fd3` |
+| `.lean-receipts/b8fd0a4e381d-comparator.json` (used here) | statement comparison | `b8fd0a4e381d` | 2026-11-30 | — | `6b08ef5ead7af71baa313b14bf075f78799d5e5a4505ac87ebc90ae4098704d8` |
+| `.lean-receipts/b8fd0a4e381d-systemd-user-airy1-v0110-main-verify.service-b339a3f423e14e54976990d7e2488c4d-h-f985343177f7.json` (used here) | build | `b8fd0a4e381d` | 2026-11-30 | — | `8f4bf535baf199bb703cf905566f95af8f47ad03853d401e66283e76835009c1` |
 | `.lean-receipts/e91b7889be06-comparator.json` | statement comparison | `e91b7889be06` | 2026-11-20 | — | `1848f9de577e72defb797ae8e3990e73b084fd9622963621b5e1e3eac235dbcf` |
 | `.lean-receipts/e91b7889be06-systemd-user-airy1-gumbel-lean-verify.service-a651ab0e9f964e2bae2aa65c51ee6345-h-f985343177f7.json` | build | `e91b7889be06` | 2026-11-20 | — | `c7b3e3a6feecfecf73d6706dbef25abf7f8ff1cab8474c035776c5d0265fa239` |
 
@@ -1283,7 +1287,7 @@ The full account of what each check covers and what it takes on trust is lean-pk
 ```bash
 git clone https://github.com/chenle02/airy1-gumbel-lean
 cd airy1-gumbel-lean
-git checkout 11349ebac13b451db1f1118afeae70da31f6a9b6   # the commit the build check binds
+git checkout b8fd0a4e381d313b3a73b3ec7d51d5ea6835e878   # the commit the build check binds
 lake exe cache get
 lake build
 ```
@@ -1292,7 +1296,7 @@ Expected: `#print axioms` on any declaration above reports a subset of {`Classic
 
 ## Citation
 
-Le Chen. *airy1-gumbel-lean: Lean companion to Gumbel fluctuations of the maximum of the Airy\_1 process*. Version 0.10.1. [doi:10.5281/zenodo.24398888](https://doi.org/10.5281/zenodo.24398888).
+Le Chen. *airy1-gumbel-lean: Lean companion to Gumbel fluctuations of the maximum of the Airy\_1 process*. Version 0.11.0. [doi:10.5281/zenodo.24398888](https://doi.org/10.5281/zenodo.24398888).
 
 It formalizes results of *Gumbel Fluctuations of the Maximum of the Airy\_1 Process*, [arXiv:2611.23658v1](https://arxiv.org/abs/2611.23658v1). See [CITATION.cff](CITATION.cff).
 
