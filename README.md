@@ -125,9 +125,34 @@ the earlier association-route headline, Lemma 4.2 (since v0.5.0) and Proposition
 >   larger parameter range), with no named input. All twelve are shown as outside in
 >   `coverage.yaml` only because its rows can name main-package claims alone; each row
 >   gives the declarations.
+> - Corollary 1.3 and Proposition 1.4 are proved for a general process under the
+>   Quastel–Remenik block-law records `QRUnitBlockLaw`, `QRTwoBlockLaw` and
+>   `QRTwoIntervalLaw` (`pair_adjacent_isEquivalent`, `touching_of_QR`,
+>   `separated_pair_bound`, `separated_of_QR`), which are proved for the constructed
+>   process. Since v0.11.0 both are also proved for the constructed process with no named
+>   input: Corollary 1.3 in its joint form
+>   (`pair_adjacent_isEquivalent_airy1_no_fdd_goe_input`; the conditional form, the paper's
+>   "in particular", follows with the one-block tail and is not a separate theorem),
+>   Proposition 1.4 as a two-constant form of the bound (1.4)
+>   (`separated_pair_bound_airy1_no_fdd_goe_input`) and the sum at Gumbel levels
+>   (`separated_airy1_no_fdd_goe_input`, `N Σ_{j=2}^{m_N} → 0`), not as `o(ρ(M))` over
+>   `j ≤ ⌊χ√(2M)⌋`.
 > - This repository does not certify the whole manuscript: it checks the main theorem
 >   along the route described above and the component results listed in
 >   [`claims.yaml`](claims.yaml) and [`contrib/claims.yaml`](contrib/claims.yaml).
+
+Since v0.11.0, Corollary 1.3 and Proposition 1.4 are proved for the constructed process
+with no named input, in
+[`Airy1Gumbel/QRComposedCorollaries.lean`](Airy1Gumbel/QRComposedCorollaries.lean): four
+corollaries apply the general block-maxima theorems to `airy1BlockMax airy1FddPositive_holds`
+under `airy1Law airy1FddPositive_holds`, with the Quastel–Remenik block laws supplied by
+the input-free v0.10.0 corollaries. `pair_adjacent_isEquivalent_airy1_no_fdd_goe_input`
+states Corollary 1.3 in its joint form, `P(Y₀ > M, Y₁ > M) ~ ρ(M)/(4M)` as `M → ∞`, and
+`touching_airy1_no_fdd_goe_input` is the touching estimate of Section 5,
+`N P(Y₀ > u_N(z), Y₁ > u_N(z)) → 0`. `separated_pair_bound_airy1_no_fdd_goe_input` is the
+bound of Proposition 1.4 in a two-constant form that implies (1.4), and
+`separated_airy1_no_fdd_goe_input` the sum at Gumbel levels. No existing statement, proof,
+claim or input changed; the four new claims are `internal` (built, not compared).
 
 Since v0.10.0, `GOELeftTail` and `Airy1FddPositive` are theorems with no hypothesis, and
 the headline holds under one named input, `CubicStrongMixing`.
@@ -486,7 +511,7 @@ To use the library from another Lake project:
 [[require]]
 name = "airy1-gumbel-lean"
 git = "https://github.com/chenle02/airy1-gumbel-lean"
-rev = "v0.10.1"
+rev = "v0.11.0"
 ```
 
 ## Trust and axioms

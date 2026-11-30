@@ -2,6 +2,28 @@
 
 Result numbers are those of arXiv:2611.23658v1.
 
+## 0.11.0
+
+- Four input-free corollaries in `Airy1Gumbel/QRComposedCorollaries.lean`: the general
+  block-maxima theorems `pair_adjacent_isEquivalent`, `touching_of_QR`,
+  `separated_pair_bound` and `separated_of_QR` at the constructed block maxima
+  `airy1BlockMax airy1FddPositive_holds` under `airy1Law airy1FddPositive_holds`, with the
+  Quastel–Remenik block laws supplied by the input-free v0.10.0 corollaries:
+  `pair_adjacent_isEquivalent_airy1_no_fdd_goe_input` (Corollary 1.3 in its joint form
+  `P(Y₀ > M, Y₁ > M) ~ ρ(M)/(4M)`), `touching_airy1_no_fdd_goe_input` (the Section 5
+  touching estimate), `separated_pair_bound_airy1_no_fdd_goe_input` (the bound of
+  Proposition 1.4 in a two-constant form implying (1.4)) and
+  `separated_airy1_no_fdd_goe_input` (the sum at Gumbel levels). Four claims appended to
+  `claims.yaml`, all `internal` (built, not compared); the comparator configurations are
+  unchanged.
+- `coverage.yaml`: the Corollary 1.3 and Proposition 1.4 rows move to `same-assumptions`,
+  naming the new input-free claims and the input-free Quastel–Remenik law corollaries; each
+  note names the general originals, which take the QR records. Four rows are now
+  `same-assumptions`.
+- No existing statement, proof, claim or input changed; no input is added.
+- Both packages move to version 0.11.0; the lower-tier and comparator receipts of both are
+  re-cut.
+
 ## 0.10.1
 
 Zenodo: version DOI [10.5281/zenodo.24684407](https://doi.org/10.5281/zenodo.24684407); concept DOI [10.5281/zenodo.24398888](https://doi.org/10.5281/zenodo.24398888).

@@ -43,26 +43,20 @@ rows:
       - airy1-gumbel-lean/airy1law-sup-le-eq-fredholmdet-prime-no-fdd-goe-input
     note: "Proved with no named input since v0.10.0, at the process level on [0, T] for every T > 0, and the determinant law for T >= 1 (_no_fdd_goe_input). The originals (fixed-interval-tail-expansion, interval-hitting-law-positive-length, block-law-unconditional) are unchanged and take Airy1FddPositive and GOELeftTail. Version 0.1.0 had T >= 1 only."
   - paper: {number: "Corollary 1.3", title: "Touching blocks"}
-    class: inputs-supplied
+    class: same-assumptions
     claims:
-      - airy1-gumbel-lean/touching-discharge
-      - airy1-gumbel-lean/qr-block-laws-theorems
+      - airy1-gumbel-lean/pair-adjacent-isequivalent-airy1-no-fdd-goe-input
+      - airy1-gumbel-lean/touching-airy1-no-fdd-goe-input
       - airy1-gumbel-lean/qrunitblocklaw-airy1-prime-no-fdd-goe-input
       - airy1-gumbel-lean/qrtwoblocklaw-airy1-prime-no-fdd-goe-input
-    inputs:
-      - "Airy1FddPositive and GOELeftTail, for the one- and two-block laws of the constructed process; since v0.10.0 both are proved, and the two _no_fdd_goe_input corollaries take no input"
-      - "QRUnitBlockLaw and QRTwoBlockLaw, hypotheses of touching_of_QR (the corollary for a general process)"
-    note: "Not reclassified: no single input-free theorem states the corollary for the constructed process. touching_of_QR takes QRUnitBlockLaw and QRTwoBlockLaw; for the constructed process both laws are proved with no input (_no_fdd_goe_input corollaries), but their composition is not a stated claim. qrTwoBlockLaw_airy1 also takes MeshHittingLimit."
+    note: "Since v0.11.0, with no named input. Joint form P(Y0 > M, Y1 > M) ~ rho(M)/(4M) (pair_adjacent_isEquivalent_airy1_no_fdd_goe_input); the conditional 1/(4M), the paper's in particular, follows with the input-free one-block tail and is not a separate claim. touching_airy1_no_fdd_goe_input is the Section 5 estimate. The general originals take the QR records."
   - paper: {number: "Proposition 1.4", title: "Separated blocks"}
-    class: inputs-supplied
+    class: same-assumptions
     claims:
-      - airy1-gumbel-lean/separated-discharge
-      - airy1-gumbel-lean/qr-two-interval-law-theorem
+      - airy1-gumbel-lean/separated-pair-bound-airy1-no-fdd-goe-input
+      - airy1-gumbel-lean/separated-airy1-no-fdd-goe-input
       - airy1-gumbel-lean/qrtwointervallaw-airy1-no-fdd-goe-input
-    inputs:
-      - "Airy1FddPositive and GOELeftTail, for the unit-block and two-interval laws of the constructed process; since v0.10.0 both are proved, and the _no_fdd_goe_input corollary takes no input"
-      - "QRUnitBlockLaw and QRTwoIntervalLaw, hypotheses of separated_of_QR (the proposition for a general process)"
-    note: "Not reclassified: no single input-free theorem states the proposition for the constructed process. separated_of_QR takes QRUnitBlockLaw and QRTwoIntervalLaw; for the constructed process both laws are proved with no input (_no_fdd_goe_input corollaries), but their composition is not a stated claim."
+    note: "Since v0.11.0, with no named input. The pointwise bound is in a two-constant form that implies (1.4) with C = max(C1, C2), K = max(K, 1/2) for u >= 1. The sum is exported at Gumbel levels (N * sum_{j=2}^{m_N} -> 0), not as o(rho(M)) over j <= floor(chi sqrt(2M)), as since v0.1.0. The general originals take the QR records."
   - paper: {number: "Lemma 3.1", title: "Two-interval determinant formula"}
     class: same-assumptions
     claims:
