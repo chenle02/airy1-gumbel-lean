@@ -1114,3 +1114,31 @@ claims:
     file: Airy1Gumbel/GOELeftTailCorollaries.lean
     status: internal
     keywords: [airy1, goe]
+  - id: airy1-gumbel-lean/touching-airy1-no-fdd-goe-input
+    decl: Airy1Gumbel.touching_airy1_no_fdd_goe_input
+    kind: theorem
+    summary: "Corollary of `touching_of_QR` for the constructed Airy₁ process with no input records."
+    file: Airy1Gumbel/QRComposedCorollaries.lean
+    status: internal
+    keywords: [airy1, block-maxima]
+  - id: airy1-gumbel-lean/separated-airy1-no-fdd-goe-input
+    decl: Airy1Gumbel.separated_airy1_no_fdd_goe_input
+    kind: theorem
+    summary: "Corollary of `separated_of_QR` for the constructed Airy₁ process with no input records."
+    file: Airy1Gumbel/QRComposedCorollaries.lean
+    status: internal
+    keywords: [airy1, block-maxima]
+  - id: airy1-gumbel-lean/pair-adjacent-isequivalent-airy1-no-fdd-goe-input
+    decl: Airy1Gumbel.pair_adjacent_isEquivalent_airy1_no_fdd_goe_input
+    kind: theorem
+    summary: "Corollary of `pair_adjacent_isEquivalent` for the constructed Airy₁ process with no input records."
+    file: Airy1Gumbel/QRComposedCorollaries.lean
+    status: internal
+    keywords: [airy1, block-maxima]
+  - id: airy1-gumbel-lean/separated-pair-bound-airy1-no-fdd-goe-input
+    decl: Airy1Gumbel.separated_pair_bound_airy1_no_fdd_goe_input
+    kind: theorem
+    summary: "Corollary of `separated_pair_bound` for the constructed Airy₁ process with no input records."
+    file: Airy1Gumbel/QRComposedCorollaries.lean
+    status: internal
+    keywords: [airy1, block-maxima]

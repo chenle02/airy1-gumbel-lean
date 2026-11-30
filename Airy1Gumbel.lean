@@ -58,3 +58,4 @@ import Airy1Gumbel.FddFromTasepCorollaries
 import Airy1Gumbel.GOETraceBound
 import Airy1Gumbel.GOELeftTailDischarge
 import Airy1Gumbel.GOELeftTailCorollaries
+import Airy1Gumbel.QRComposedCorollaries

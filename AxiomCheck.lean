@@ -946,3 +946,7 @@ import Airy1Gumbel
 #print axioms Airy1Gumbel.qrUnitBlockLaw_airy1'_no_fdd_goe_input
 #print axioms Airy1Gumbel.tail_sensitive_newman_airy1_no_fdd_goe_input
 #print axioms Airy1Gumbel.airy1Law_interval_tail_sub_traceLead_isLittleO_no_fdd_goe_input
+#print axioms Airy1Gumbel.pair_adjacent_isEquivalent_airy1_no_fdd_goe_input
+#print axioms Airy1Gumbel.separated_airy1_no_fdd_goe_input
+#print axioms Airy1Gumbel.separated_pair_bound_airy1_no_fdd_goe_input
+#print axioms Airy1Gumbel.touching_airy1_no_fdd_goe_input
