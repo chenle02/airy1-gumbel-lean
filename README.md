@@ -93,10 +93,11 @@ the earlier association-route headline, Lemma 4.2 (since v0.5.0) and Proposition
 >   Basu–Bhattacharjee (2024) and which is assumed, not proved, here. The headline
 >   `_final₂` still uses exactly its three inputs and does not use the new one.
 > - Proposition 1.2 is proved for the constructed process for every `T > 0` (since
->   v0.2.0), under `Airy1FddPositive` and `GOELeftTail`; like the headline, it is
->   conditional on those inputs.
+>   v0.2.0), under `Airy1FddPositive` and `GOELeftTail`, and since v0.10.0 with no named
+>   input (`airy1Law_interval_tail_sub_traceLead_isLittleO_no_fdd_goe_input`).
 > - Lemma 3.1 is proved for the constructed process for two intervals of any equal
->   length `T > 0` (since v0.3.0), under `Airy1FddPositive` and `GOELeftTail`. What is
+>   length `T > 0` (since v0.3.0), under `Airy1FddPositive` and `GOELeftTail`, and since
+>   v0.10.0 with no named input (`_no_fdd_goe_input`). What is
 >   formalized is the trace-class form (3.3) of Remark 3.2, `det(I − K̃∪)` with the
 >   conjugated kernel. The determinant displayed in (3.1) has no separate Lean
 >   definition: the paper reads it through (3.3), and that reading is the paper's, not
@@ -485,7 +486,7 @@ To use the library from another Lake project:
 [[require]]
 name = "airy1-gumbel-lean"
 git = "https://github.com/chenle02/airy1-gumbel-lean"
-rev = "v0.10.0"
+rev = "v0.10.1"
 ```
 
 ## Trust and axioms

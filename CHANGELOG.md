@@ -2,6 +2,28 @@
 
 Result numbers are those of arXiv:2611.23658v1.
 
+## 0.10.1
+
+Docs-only release (the v0.10.0 carry-overs). No statement, proof, claim or input changed;
+`claims.yaml` and `contrib/claims.yaml` are unchanged.
+
+- `coverage.yaml`: the rows of Proposition 1.2 and Lemma 3.1 move to `same-assumptions`:
+  each now names only its input-free `_no_fdd_goe_input` claims (since v0.10.0), which take
+  no named input; the note says that the original theorems are unchanged and take
+  `Airy1FddPositive` and `GOELeftTail`. The rows of Corollary 1.3 and Proposition 1.4 stay
+  `inputs-supplied`: their statements are proved for a general process
+  (`touching_of_QR`, `separated_of_QR`) under the records `QRUnitBlockLaw`,
+  `QRTwoBlockLaw` and `QRTwoIntervalLaw`, which are proved with no input for the
+  constructed process, but no single input-free theorem states the result for it; the rows
+  now list those records and say so.
+- `Challenge.lean` module docstring (comment only, the code tokens are unchanged): it said
+  the comparator "does not verify the inputs themselves"; since v0.10.0 the comparator
+  checks `goeLeftTail_holds` and `airy1FddPositive_holds`, while `CubicStrongMixing` and
+  the other named inputs remain assumed.
+- README: the Proposition 1.2 and Lemma 3.1 items mention their input-free forms.
+- Both packages move to version 0.10.1; the lower-tier and comparator receipts of both are
+  re-cut (`Challenge.lean` and the lakefiles are build inputs).
+
 ## 0.10.0
 
 Zenodo: version DOI [10.5281/zenodo.24507461](https://doi.org/10.5281/zenodo.24507461); concept DOI [10.5281/zenodo.24398888](https://doi.org/10.5281/zenodo.24398888).

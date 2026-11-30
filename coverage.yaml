@@ -37,16 +37,11 @@ rows:
       - "CubicStrongMixing: strong mixing between past and future sigma-algebras at rate exp(-c d^3) (Chen-Pu, arXiv 2607.17113, Proposition 3.1), stated for the process built from airy1FddPositive_holds and goeLeftTail_holds"
     note: "New in v0.10.0: the conclusion of the first row under CubicStrongMixing only. Both records are proved with no hypothesis: goeLeftTail_holds : GOELeftTail, airy1FddPositive_holds : Airy1FddPositive. No input is added; _final2 and every original statement are unchanged and still take the records as hypotheses. All three claims are compared; _final2_no_fdd_input_no_goe_input is built, not compared."
   - paper: {number: "Proposition 1.2", title: "Two-term expansion of the one-block tail"}
-    class: inputs-supplied
+    class: same-assumptions
     claims:
-      - airy1-gumbel-lean/fixed-interval-tail-expansion
-      - airy1-gumbel-lean/interval-hitting-law-positive-length
-      - airy1-gumbel-lean/block-law-unconditional
       - airy1-gumbel-lean/airy1law-interval-tail-sub-tracelead-islittleo-no-fdd-goe-input
       - airy1-gumbel-lean/airy1law-sup-le-eq-fredholmdet-prime-no-fdd-goe-input
-    inputs:
-      - "Airy1FddPositive and GOELeftTail, for the process-level interval hitting law; since v0.10.0 both are proved, and the two _no_fdd_goe_input corollaries take no input"
-    note: "Proved at the process level on [0, T] for every T > 0 (fixed-interval-tail-expansion), from the contrib expansion AiryConj.piT_sub_traceLead_isLittleO, the hitting law at weight a >= T + 1 and the eventual determinant agreement; block-law-unconditional is the law for T >= 1. Since v0.10.0 both with no input (_no_fdd_goe_input). Version 0.1.0 had the process-level statement for T >= 1 only."
+    note: "Proved with no named input since v0.10.0, at the process level on [0, T] for every T > 0, and the determinant law for T >= 1 (_no_fdd_goe_input). The originals (fixed-interval-tail-expansion, interval-hitting-law-positive-length, block-law-unconditional) are unchanged and take Airy1FddPositive and GOELeftTail. Version 0.1.0 had T >= 1 only."
   - paper: {number: "Corollary 1.3", title: "Touching blocks"}
     class: inputs-supplied
     claims:
@@ -56,6 +51,8 @@ rows:
       - airy1-gumbel-lean/qrtwoblocklaw-airy1-prime-no-fdd-goe-input
     inputs:
       - "Airy1FddPositive and GOELeftTail, for the one- and two-block laws of the constructed process; since v0.10.0 both are proved, and the two _no_fdd_goe_input corollaries take no input"
+      - "QRUnitBlockLaw and QRTwoBlockLaw, hypotheses of touching_of_QR (the corollary for a general process)"
+    note: "Not reclassified: no single input-free theorem states the corollary for the constructed process. touching_of_QR takes QRUnitBlockLaw and QRTwoBlockLaw; for the constructed process both laws are proved with no input (_no_fdd_goe_input corollaries), but their composition is not a stated claim. qrTwoBlockLaw_airy1 also takes MeshHittingLimit."
   - paper: {number: "Proposition 1.4", title: "Separated blocks"}
     class: inputs-supplied
     claims:
@@ -64,18 +61,15 @@ rows:
       - airy1-gumbel-lean/qrtwointervallaw-airy1-no-fdd-goe-input
     inputs:
       - "Airy1FddPositive and GOELeftTail, for the unit-block and two-interval laws of the constructed process; since v0.10.0 both are proved, and the _no_fdd_goe_input corollary takes no input"
+      - "QRUnitBlockLaw and QRTwoIntervalLaw, hypotheses of separated_of_QR (the proposition for a general process)"
+    note: "Not reclassified: no single input-free theorem states the proposition for the constructed process. separated_of_QR takes QRUnitBlockLaw and QRTwoIntervalLaw; for the constructed process both laws are proved with no input (_no_fdd_goe_input corollaries), but their composition is not a stated claim."
   - paper: {number: "Lemma 3.1", title: "Two-interval determinant formula"}
-    class: inputs-supplied
+    class: same-assumptions
     claims:
-      - airy1-gumbel-lean/two-interval-law-equal-length
-      - airy1-gumbel-lean/two-block-law
-      - airy1-gumbel-lean/qr-two-interval-law-theorem
       - airy1-gumbel-lean/airy1law-two-blocks-le-eq-fredholmdet-of-length-no-fdd-goe-input
       - airy1-gumbel-lean/airy1law-two-blocks-le-eq-fredholmdet-no-fdd-goe-input
       - airy1-gumbel-lean/qrtwointervallaw-airy1-no-fdd-goe-input
-    inputs:
-      - "Airy1FddPositive and GOELeftTail, for the two-interval hitting law of the constructed process; since v0.10.0 both are proved, and the three _no_fdd_goe_input corollaries take no input"
-    note: "Proved for every T > 0, r > 0, M > 0 at any weight a >= 2T + r + 1 (two-interval-law-equal-length), in the trace-class form (3.3) of Remark 3.2: det(I - K~), K~ the conjugated kernel of (3.2). The determinant displayed in (3.1) has no separate Lean definition; the paper reads it through (3.3). Versions 0.1.0 and 0.2.0 had T = 1 only."
+    note: "Proved with no named input since v0.10.0 for T, r, M > 0 at any weight a >= 2T + r + 1, in the trace-class form (3.3) of Remark 3.2; (3.1) has no separate Lean definition. The originals (two-interval-law-equal-length, two-block-law, qr-two-interval-law-theorem) are unchanged and take Airy1FddPositive and GOELeftTail. Versions 0.1.0 and 0.2.0 had T = 1 only."
   - paper: {number: "Lemma 3.3", title: "Joint inclusion for separated blocks"}
     class: outside
     note: "Proved in a different form: joint_exceed_eq_detComb (Airy1Gumbel/Separated.lean) holds eventually in u (paper: sqrt(2M) >= r + 3) under the QR records, proved for airy1Law under Airy1FddPositive and GOELeftTail; the decomposition, AiryTwoInt.twoIntKCup_decomp (contrib TwoInterval/TwoIntervalOps.lean), as stated. Shown as outside only because coverage rows can name main-package claims alone."
