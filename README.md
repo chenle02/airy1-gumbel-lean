@@ -390,7 +390,7 @@ narrated by a synthetic voice). The last one also describes this Lean companion.
 3. [The tail over one interval](https://www.youtube.com/watch?v=S4BQ94UsA4E)
 4. [Two separated intervals](https://www.youtube.com/watch?v=zdchJXLYgP4)
 5. [The middle range and the blocking argument](https://www.youtube.com/watch?v=15Vr6Y1wSUA)
-6. [What is new, what is open, and the Lean check](https://www.youtube.com/watch?v=Tmh-qMmnL04)
+6. [What is new, what is open, and the Lean check](https://www.youtube.com/watch?v=ClwJ0HtlC6c)
 
 A second series of four videos explains the companion paper, Chen and Pu, *Two-time spatial
 decorrelation for the flat KPZ fixed point* ([arXiv 2607.17113](https://arxiv.org/abs/2607.17113)),
