@@ -4,6 +4,8 @@ Result numbers are those of arXiv:2611.23658v1.
 
 ## 0.10.1
 
+Zenodo: version DOI [10.5281/zenodo.24684407](https://doi.org/10.5281/zenodo.24684407); concept DOI [10.5281/zenodo.24398888](https://doi.org/10.5281/zenodo.24398888).
+
 Docs-only release (the v0.10.0 carry-overs). No statement, proof, claim or input changed;
 `claims.yaml` and `contrib/claims.yaml` are unchanged.
 
