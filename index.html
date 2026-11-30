@@ -14,7 +14,7 @@
   <a class="skip" href="#content">Skip to content</a>
   <header>
     <a class="brand" href="./"><span>Airy₁ Gumbel: Lean Companion</span></a>
-    <a class="version" href="https://github.com/chenle02/airy1-gumbel-lean/releases/tag/v0.10.0" title="Release v0.10.0">v0.10.0</a>
+    <a class="version" href="https://github.com/chenle02/airy1-gumbel-lean/releases/tag/v0.10.1" title="Release v0.10.1">v0.10.1</a>
     <span class="tagline">Lean 4 paper companion · Theorem 1.1 under one named input, CubicStrongMixing · Apache-2.0</span>
   </header>
   <div class="shell">
@@ -187,12 +187,13 @@ Basu–Bhattacharjee (2024) and which is assumed, not proved, here. The headline
 </li>
 <li>
 <p>Proposition 1.2 is proved for the constructed process for every <code>T &gt; 0</code> (since
-v0.2.0), under <code>Airy1FddPositive</code> and <code>GOELeftTail</code>; like the headline, it is
-conditional on those inputs.</p>
+v0.2.0), under <code>Airy1FddPositive</code> and <code>GOELeftTail</code>, and since v0.10.0 with no named
+input (<code>airy1Law_interval_tail_sub_traceLead_isLittleO_no_fdd_goe_input</code>).</p>
 </li>
 <li>
 <p>Lemma 3.1 is proved for the constructed process for two intervals of any equal
-length <code>T &gt; 0</code> (since v0.3.0), under <code>Airy1FddPositive</code> and <code>GOELeftTail</code>. What is
+length <code>T &gt; 0</code> (since v0.3.0), under <code>Airy1FddPositive</code> and <code>GOELeftTail</code>, and since
+v0.10.0 with no named input (<code>_no_fdd_goe_input</code>). What is
 formalized is the trace-class form (3.3) of Remark 3.2, <code>det(I − K̃∪)</code> with the
 conjugated kernel. The determinant displayed in (3.1) has no separate Lean
 definition: the paper reads it through (3.3), and that reading is the paper's, not
@@ -496,7 +497,7 @@ narrated by a synthetic voice). Episode 2 explains that mixing bound.</p>
     </main>
   </div>
   <footer>
-    Version 0.10.0 (released 2026-11-24) · <a href="https://doi.org/10.5281/zenodo.24507461">doi:10.5281/zenodo.24507461</a> · airy1-gumbel-lean · Lean code by Le Chen · the paper is by Le Chen and Fei Pu (<a href="https://arxiv.org/abs/2611.23658v1">arXiv:2611.23658v1</a>) · developed with <a href="https://github.com/lean-pkg/lean-pkg">lean-pkg</a> · <a href="https://github.com/chenle02/airy1-gumbel-lean/blob/main/CITATION.cff">CITATION.cff</a> · <a href="https://github.com/chenle02/airy1-gumbel-lean/blob/main/LICENSE">Apache-2.0</a>
+    Version 0.10.1 (released 2026-11-30) · <a href="https://doi.org/10.5281/zenodo.24684407">doi:10.5281/zenodo.24684407</a> · airy1-gumbel-lean · Lean code by Le Chen · the paper is by Le Chen and Fei Pu (<a href="https://arxiv.org/abs/2611.23658v1">arXiv:2611.23658v1</a>) · developed with <a href="https://github.com/lean-pkg/lean-pkg">lean-pkg</a> · <a href="https://github.com/chenle02/airy1-gumbel-lean/blob/main/CITATION.cff">CITATION.cff</a> · <a href="https://github.com/chenle02/airy1-gumbel-lean/blob/main/LICENSE">Apache-2.0</a>
   </footer>
 </body>
 </html>
