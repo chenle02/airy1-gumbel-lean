@@ -549,8 +549,9 @@ Developed and verified with [lean-pkg](https://github.com/lean-pkg/lean-pkg) ([d
 
 The Lean code is by Le Chen (Auburn University); the mathematics is from the paper by
 Le Chen and Fei Pu cited above. AI coding assistants, chiefly Anthropic's Claude, helped
-write the code and the documentation. Lean's kernel checked the proofs; Le Chen is
-responsible for the statements and their correspondence to the paper.
+write the code and the documentation under Le Chen's direction. Lean's kernel checked
+the proofs; Le Chen is responsible for the statements and their correspondence to the
+paper.
 
 Licensed under the Apache License 2.0 ([`LICENSE`](LICENSE)); see [`NOTICE.md`](NOTICE.md)
 and [`CITATION.cff`](CITATION.cff).
